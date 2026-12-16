@@ -1,5 +1,5 @@
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../models/product.dart';
 
 class ProductDetailScreen extends StatelessWidget {
@@ -44,7 +44,7 @@ class ProductDetailScreen extends StatelessWidget {
                             : Image.network(
                                 product.image!,
                                 fit: BoxFit.contain,
-                                errorBuilder: (_, __, ___) =>
+                                errorBuilder: (_, _, _) =>
                                     const Icon(
                                   Icons.broken_image,
                                   size: 100,
